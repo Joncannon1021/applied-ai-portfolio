@@ -1,0 +1,4 @@
+{"sequence": 1, "input": {"temperature": 72}, "decision": "normal"}
+{"sequence": 2, "input": {"temperature": 85}, "decision": "inspect"}
+{"sequence": 3, "input": {"temperature": 79}, "decision": "normal"}
+{"sequence": 4, "input": {"temperature": 91}, "decision": "inspect"}
